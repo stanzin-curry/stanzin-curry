@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/STATUS-BUILDING-FF2E97?style=for-the-badge&logo=statuspage&logoColor=black" alt="Status: building" />
 </p>
 
-> <em>✏️ A one-line intro about you.</em>
+> <em>Multi Tasking</em>
 
 ---
 
